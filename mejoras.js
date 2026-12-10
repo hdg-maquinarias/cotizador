@@ -168,8 +168,7 @@
         c.fillText(usd(p[1]), m + 30, y + 168, mid - m - 50);
         c.fillText(usd(p[3]), mid + 30, y + 168, mid - m - 50);
         c.fillStyle = '#888'; F('400', 24);
-        c.fillText('incluye IVA y flete', m + 30, y + 202);
-        c.fillText('sin IVA ni flete', mid + 30, y + 202);
+        c.fillText('incluye IVA TOTAL y flete hasta concesionario', m + 30, y + 202, mid - m - 50);
         F('400', 26); c.fillText('Total financiado: ' + usd(p[4]), m + 30, y + 240);
         y += h + 16;
       });
