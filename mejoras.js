@@ -1,7 +1,15 @@
 /* HDG Cotizador - mejoras: solapa "Contado especial" + salida JPG/PDF legible para celular */
 (function () {
   var $ = function (id) { return document.getElementById(id); };
-  var modo = 'n';
+    var cardHTMLOriginal = cardHTML;
+  cardHTML = function (plan, badge, featured, total, iva, cuotas) {
+    cuotas.forEach(function (cuota) {
+      if (/^Cuotas/.test(cuota.label)) cuota.detail = '';
+    });
+    return cardHTMLOriginal(plan, badge, featured, total, iva, cuotas);
+  };
+
+var modo = 'n';
 
   // ---------- Estilos ----------
   var st = document.createElement('style');
